@@ -1,0 +1,6 @@
+{
+  "name": "JanSathi AI (जनसाथी AI)",
+  "description": "Your AI Guide to Indian Government Schemes — natural Hindi and English conversational assistant for student scholarships, farmer schemes, and official portals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
